@@ -1,0 +1,8 @@
+allowBuilds:
+  esbuild: set this to true or false
+  tesseract.js: set this to true or false
+onlyBuiltDependencies:
+  - esbuild
+  - tesseract.js
+overrides:
+  uuid: 11.1.1

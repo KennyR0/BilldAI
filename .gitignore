@@ -1,0 +1,7 @@
+node_modules
+dist
+coverage
+.vercel
+output
+*.local
+.DS_Store
